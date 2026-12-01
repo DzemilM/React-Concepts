@@ -30,6 +30,12 @@ The folders follow the two parts of the Udemy course I'm working through.
 | [`3.Two Way Binding/`](React%20Essentials%20-%20Deep%20Dive/3.Two%20Way%20Binding/) | Inputs, textareas and selects whose value comes from state and whose changes write back to it | Done (Udemy exercise, 6 exercises, cold test, 4 spot-the-bug tasks; no exam) |
 | [`4.Lifting State Up/`](React%20Essentials%20-%20Deep%20Dive/4.Lifting%20State%20Up/) | Sharing state between components: the parent owns it, passes values and functions down, and children send choices up as arguments | Done (3 exercise sets, cold test, exam, drill) |
 
+### React Styling
+
+| Folder | Concept | Status |
+| --- | --- | --- |
+| [`React Styling/`](React%20Styling/) | Vanilla CSS, inline styles, dynamic classes, CSS Modules, Styled Components, Tailwind: all ways of producing a `className` string or a `style` object | Done (skimmed on purpose: explanation files + 3 Udemy exercises; no exercise set, cold test or exam) |
+
 ## How each concept gets drilled
 
 Three passes, in order. Each one tests something the previous one doesn't:
