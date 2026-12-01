@@ -220,6 +220,18 @@ I run the code in StackBlitz (browser, no local install). Component code goes in
   **Loose end:** reading fields off a `.find()` result separately (`name={selected.name}`) instead of
   passing the whole object and checking it in the child. I know it can be `undefined`; the fix
   pattern still came from Claude.
+- **React Styling — done** (2026-12-01, glossed on purpose: explanation files only, no exercise set,
+  cold test or exam). Udemy lectures 106–125 + Coding Exercises 17–19, in `React Styling/` at the
+  repo root. The idea underneath: React has no styling system — `className` takes a **string**,
+  `style` takes an **object**, and every approach (vanilla CSS, inline, CSS Modules, Styled
+  Components, Tailwind) is a way of producing one of those. Conditional styling is picking that
+  value with plain JS. Vanilla CSS is global even when split per component; CSS Modules rename
+  classes (`classes.title` is a generated string); Styled Components use `$props` to keep
+  style-only props off the DOM; Tailwind needs full class names written out. Practised only inline
+  styles and dynamic classes (the three Udemy exercises). Modules, Styled Components and Tailwind
+  were read, not practised: I'll learn them in real projects. 18 was right first try. The recurring
+  slip was syntax: inside an object I wrote `=`, then `===`, where the key needs `:`. Computing the
+  value above the `return` first fixed it.
 
 ## My known weak spots
 
