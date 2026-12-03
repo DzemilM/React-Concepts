@@ -1,7 +1,8 @@
 # React concepts — learning repo
 
 This repo is a personal React learning workspace, one folder per concept, inside
-`React Essentials/` and `React Essentials - Deep Dive/` (numbered in the order I did them). It is
+numbered section folders (`1.React Essentials/`, `2.React Essentials - Deep Dive/`,
+`3.React Styling/`, `4.Debugging React Apps/`), with units numbered in the order I did them. It is
 **not** an application — the code here exists to drill concepts until they stick. I follow a
 Udemy React course; each unit here matches a section of it.
 
@@ -221,8 +222,7 @@ I run the code in StackBlitz (browser, no local install). Component code goes in
   passing the whole object and checking it in the child. I know it can be `undefined`; the fix
   pattern still came from Claude.
 - **React Styling — done** (2026-12-01, glossed on purpose: explanation files only, no exercise set,
-  cold test or exam). Udemy lectures 106–125 + Coding Exercises 17–19, in `React Styling/` at the
-  repo root. The idea underneath: React has no styling system — `className` takes a **string**,
+  cold test or exam). Udemy lectures 106–125 + Coding Exercises 17–19, in `3.React Styling/`. The idea underneath: React has no styling system — `className` takes a **string**,
   `style` takes an **object**, and every approach (vanilla CSS, inline, CSS Modules, Styled
   Components, Tailwind) is a way of producing one of those. Conditional styling is picking that
   value with plain JS. Vanilla CSS is global even when split per component; CSS Modules rename
@@ -232,6 +232,18 @@ I run the code in StackBlitz (browser, no local install). Component code goes in
   were read, not practised: I'll learn them in real projects. 18 was right first try. The recurring
   slip was syntax: inside an object I wrote `=`, then `===`, where the key needs `:`. Computing the
   value above the `return` first fixed it.
+- **Debugging React Apps — done** (2026-12-03, glossed on purpose: explanation files only).
+  Udemy lectures 126–131 + Coding Exercise 20, in `4.Debugging React Apps/`. Two kinds of bug: a
+  **crash** (read the message: the first line says what, the first stack-trace line in *my* file
+  says where; `Cannot read properties of undefined (reading 'x')` means the thing **left of** `.x`
+  is undefined) and a **logical error** (no message, so look at real values: breakpoints in
+  Sources, `console.log`, React DevTools' Components tab for props and state). Strict Mode renders
+  every component twice in development so impure code (mutating during render) shows itself.
+  Exercise 20 fixed unaided: `const` used where `function` was needed, a capitalised `<Div>`, and a
+  broken function stored in a `const`. Rule 3 finally landed in a prediction: React looks inside
+  the variable `Div`, there isn't one, so it throws `Div is not defined`, and `const Div = 'div'`
+  would make it render a plain `<div>`. Still said "component" for "variable" and "undefined" for
+  "not defined" before correcting.
 
 ## My known weak spots
 
